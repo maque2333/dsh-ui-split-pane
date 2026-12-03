@@ -1,0 +1,44 @@
+{
+  "name": "dsh-ui-split-pane",
+  "version": "0.1.2",
+  "description": "DSH same-Session split view: a read-only context pane on the left and the normal interactive conversation on the right, with independent scrolling.",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "client": {
+      "platform": "web"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.1 <0.3.0"
+  },
+  "author": "maque2333",
+  "homepage": "https://github.com/maque2333/dsh-ui-split-pane#readme",
+  "bugs": {
+    "url": "https://github.com/maque2333/dsh-ui-split-pane/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maque2333/dsh-ui-split-pane.git"
+  }
+}
